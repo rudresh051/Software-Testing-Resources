@@ -1,11 +1,9 @@
 ## Test scenarios
-Test scenarios are high level documentation of test cases or high level documentation of the functionalities
-whith are to be tested.  
+Test scenarios are high level documentation of test cases or high level documentation of the functionalities which are to be tested.  
 
 Points to remember while writing test scenarios:  
 
-* Think from an end-user perspective. Just like when writing test cases, it is crucial to write meaningful and
-successful test sc arios from a user's point of view.  
+* Think from an end-user perspective. Just like when writing test cases, it is crucial to write meaningful and successful test scenarios from a user's point of view.  
 
 * Ensure test scenarios are reusable, reproducible, and specific. Make sure test scenarios cover specific
 user stories in detail, can be tested independently, and include key information.
@@ -23,6 +21,7 @@ forgot password, also we need to check for GUI(is logn functionality user friend
 mistake, anv alignment issues). We need to pick a component and derive multiple test cases for that.
 
 ## Test cases
+
 Test cases are detailed description of Test scenarios.  
 Test scenario description(it can be considered as a Test case) for a login page:  
 Below example, we choose one example Username text field   
@@ -38,32 +37,39 @@ Positive Test ses/Test scenario description for username text field:
 
 
 #### Negative Test cases for username text field
+
 1. To verify if a username text field accepts combination Of upper case alphabets, number and $
 2. To verify if a username text field accepts combination Of lowercase alphabets, numbers, space and @
 3. To verify if a username text field accepts combination of lowercase alphabets and numbers-
 4. To verify if a username text field accepts combination of uppercase alphabets and numbers.
 
 ## Components in test case template
-Test case ID  
-Test scenario  
-Test scenarios description/Test case  
-Preconditions
-Test steps  
-Test data  
-Expected Result  
-Actual Result  
-Status  
-Comments  
+
+* Test case ID  
+* Test scenario  
+* Test scenarios description/Test case  
+* Preconditions
+* Test steps  
+* Test data  
+* Expected Result  
+* Actual Result  
+* Status  
+* Comments  
+
+e.g. 
+
+![alt text](image-5.png)
 
 ### Key Differences between Smoke and sanity testing
-Smoke Testing
+
+**Smoke Testing**  
 1. It is a high level Testing(Testing is done on a high level)
 2. Testing is done on unstable builds or new builds
 3. Testing can be done by both Develop rs and Testers
 4. Only positive testing can be done
 5. As soon as we get a new build, we do Smoke Testing
 
-Sanity Testing
+**Sanity Testing**  
 1. It is a deep and narrow testing
 2. Testing is done on stable builds
 3. Testing will be done only by Testers
@@ -71,6 +77,7 @@ Sanity Testing
 5. Sanity Testing will be done when a bug fixed and old build is given to us.
 
 ### What is Retesting?
+
 When a Tester finds a bug, he will inform to Developer, developer will fix the bug and give back to tester.
 Tester needs to check if this bug is really fixed or not. This process is called as Retesting.  
 

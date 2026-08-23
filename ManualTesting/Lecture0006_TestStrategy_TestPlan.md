@@ -1,9 +1,9 @@
 ## Test Strategy and Test Planning
-Test strategy is a high level plan consisting of principles that guide the overall software testing process.
-it is done at a organisation level.  
+Test strategy is a high level plan consisting of principles that guide the overall software testing process.  
+It is done at a organisation level.  
 
-It provides a structure pproach to the entire QA team, guiding them towards achievtng testing
-objectives in the most e Kient way.
+It provides a structure approach to the entire QA team, guiding them towards achievtng testing
+objectives in the most efficient way.
 
 ### Why Test Strategy?
 1. To make sure that all purposes are covered entirely and understood by all stakeholders
@@ -20,8 +20,8 @@ It is a well described document in software which defines the exact software tes
 * Review and approvals  
 
 ### Test Plan
-Test plan derives future activities of a test engineer/future scope of project
-It is prepared by Test lead and approved by test manager
+Test plan derives future activities of a test engineer/future scope of project.  
+It is prepared by Test lead and approved by test manager.  
 
 We have 15 attributes in test plan
 
